@@ -1,4 +1,4 @@
-// Revision after length check: 135/140, kept.
+// Revision after running the entry: 135/140 verified, kept.
 // Entry: Santa's late delivery excuse, cap 140 chars.
 // Six candidates were self-ranked in candidates.md;
 // the boots-and-union line won on fresh specifics.
